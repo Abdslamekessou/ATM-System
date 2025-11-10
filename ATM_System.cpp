@@ -20,7 +20,7 @@ enum enMainMenueOption {
     eDeposit = 3, eCheckBalance = 4, eExit = 5
 };
 
-const string ClientsFileName = "C:\\Programming Advices\\Course8 C++\\bank3Solution\\Clients.txt";
+const string ClientsFileName = "Clients.txt";
 
 sClient CurrentClient;
 
